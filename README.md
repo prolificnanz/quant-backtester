@@ -34,8 +34,3 @@ taken. Its largest fall was only slightly smaller.
 A likely reason is that Apple rose strongly over this period, so
 time spent in cash meant missing gains. Moving averages also react
 late to price changes.
-
-## What I would test next
-- Different average lengths, such as 10 and 30 days
-- Adding trading costs
-- Other companies and time periods
